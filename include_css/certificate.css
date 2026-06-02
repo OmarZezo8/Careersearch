@@ -1,0 +1,89 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+header{
+    background-color: #000;
+    position: fixed;
+    width: 100%;
+    display: flex;
+    top: 0;
+    left: 0;
+    color: #fff;
+    padding: 5px 35px ;
+    z-index: 10000;
+    box-shadow: 1px 1px 1px rgba(0,0, 0, .2);
+    height: 20;
+}
+header a{
+    text-decoration: none;
+    color: #fff;
+    border-radius: 3px;
+    padding: 5px 6px;
+    transition: .3s;
+}
+header a:hover{
+    background-color: rgba(255, 255, 255, .2);
+}
+header button{
+    border: none;
+    outline: none;
+    background-color: transparent;
+    transition: .3s;
+    border-radius: 50%;
+    color: #fff;
+    cursor: pointer;
+    padding: 6px 8px;
+    position: absolute;
+    right: 30px;
+}
+header button:hover{
+    background-color: rgba(255, 255, 255, .2);
+}
+header h3{
+    padding: 3px 12px;
+    text-overflow: ellipsis;
+    overflow: hidden; 
+    width: 70%;
+    white-space: nowrap;
+
+}
+.body{
+    position: fixed;
+    width: 50%;
+    left: 50%;
+    transform: translatex(-50%);
+    height: 90%;
+    top: 8%;
+}
+.body img{
+    width: 100%;
+    border-radius: 5px;
+    height: 100%;
+}
+@media(max-width:600px){
+    header h3{
+        font-size: 15px;
+    }
+    header{
+        padding: 5px 15px;
+    }
+    header a{
+        padding: 2px 4px;
+    }
+    header button{
+        padding: 4px 6px;
+        right: 3px;
+    }
+    .body{
+        width: 90%;
+    }
+}
+@media(max-height:450px){
+    .body{
+        top: 13%;
+        height: 85%;
+    }
+}

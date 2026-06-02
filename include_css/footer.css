@@ -1,0 +1,44 @@
+footer{
+    position: fixed;
+    bottom: 0px;
+    left: 0px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #fff;
+    width: 100%;
+    padding: 10px 15px 10px 15px;
+    text-align: center;
+    box-shadow: -3px 1px 6px rgba(0, 0,0, .66);
+    flex-wrap: wrap;
+}
+footer .container a{
+    text-decoration: none;
+    color:#000;
+    transition: .2s;
+}
+footer .container a:hover{
+    color: #ccc;
+}
+footer .active a{
+    text-decoration: none;
+    color: #aaa;
+}
+footer .active a:hover{
+    color: #ccc;
+}
+footer .container a span{
+    font-size: 26px;
+}
+@media(max-width:680px){
+    footer .container a h4{
+        font-size: 12px;
+    }
+}
+@media(max-width:400px){
+    footer .container a h4{
+        font-size: 8px;
+    }
+    footer .container a span{
+        font-size: 20px;
+    }
+}

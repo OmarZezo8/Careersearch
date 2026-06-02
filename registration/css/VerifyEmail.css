@@ -1,0 +1,59 @@
+body{
+    box-sizing: border-box;
+    overflow: hidden;
+
+}
+.verify{
+    position: absolute;
+    top: 36%;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    font-family: sans-serif;
+}
+.verify h1{
+    font-size: 2em;
+    font-weight: 800;
+}
+.verify input{
+    width: 24px;
+    border: none;
+    border-bottom: 1px #ccc solid;
+    outline: none;
+    font-size: 20px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.verify input:focus{
+    border-bottom: 1px #000 solid;
+}
+.verify #btn{
+    display: none;
+}
+.verify button{
+    margin-top: 15px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 6px 8px;
+    border-radius: 5px;
+    transition: .3s;
+}
+.verify button:hover{
+    background-color: rgba(0, 0,0, .6);
+}
+@media(max-width:450px){
+    .verify h1{
+        font-size: 1.3em;
+        font-weight: 800;
+    }
+    .verify h3{
+        font-size: 1em;
+    }
+    .verify input{
+        width: 14px;
+        font-size: 14px;
+    }
+}
